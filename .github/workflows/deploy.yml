@@ -1,85 +1,30 @@
 name: Deploy to GitHub Pages
 
 on:
-  push:
-    branches: ["main"] # وقتی کدی روی شاخه main فرستادی اجرا شو
-
-permissions:
-  contents: read
-  pages: write
-  id-token: write
+ push:
+  branches: ["main"]
 
 jobs:
-  build-and-deploy:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v4
+ build-and-deploy:
+  runs-on: ubuntu-latest
+  steps:
+   - name: Checkout
+     uses: actions/checkout@v4
 
-      - name: Set up Node
-        uses: actions/setup-node@v4
-        with:
-          node-version: 20
-          cache: 'npm'
+   - name: Set up Node
+     uses: actions/setup-node@v4
+     with:
+      node-version: 20
+      cache: "npm"
 
-      - name: Install dependencies
-        run: npm install
+   - name: Install dependencies
+     run: npm install
 
-      - name: Build
-        run: npm run build
+   - name: Build
+     run: npm run build
 
-      - name: Setup Pages
-        uses: actions/configure-pages@v4
-
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: './dist' # اینجا می‌گیم خروجی رو از پوشه dist بردار
-
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
-<header class="w-full">
-  <!-- محتوای هدر و ناوبری -->
-</header>
-
-<main class="mx-auto w-full max-w-6xl px-4 pt-6 md:pt-10">
-  <section class="mx-auto w-full max-w-md rounded-2xl bg-blue-400 p-6 shadow-lg">
-    <!-- فرم فروش -->
-  </section>
-</main>
-name: Deploy to GitHub Pages
-
-on:
-  push:
-    branches: ["main"]
-
-jobs:
-  build-and-deploy:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Set up Node
-        uses: actions/setup-node@v4
-        with:
-          node-version: 20
-          cache: 'npm'
-
-      - name: Install dependencies
-        run: npm install
-
-      - name: Build
-        run: npm run build
-
-      - name: Deploy
-        uses: peaceiris/actions-gh-pages@v3
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./dist
-
-.github
-
-deploy.yml
-workflows
+   - name: Deploy
+     uses: peaceiris/actions-gh-pages@v3
+     with:
+      github_token: ${{ secrets.GITHUB_TOKEN }}
+      publish_dir: ./dist
