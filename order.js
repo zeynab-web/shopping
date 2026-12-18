@@ -15,7 +15,7 @@ btn.addEventListener("click", function () {
   return;
  }
  final.value = "";
- final.value = ` ${fname} ${flastname}`;
+ //  final.value = ` ${fname} ${flastname}`;
  //  #######################
  const dropname1 = Number(dropname.value);
  const bookdrap1 = Number(bookdrap.value);
@@ -26,5 +26,5 @@ btn.addEventListener("click", function () {
  } else {
   total = total - 0;
  }
- final.value = `نام: ${fname} نام خانوادگی${flastname}\n-مبلغ نهایی: ${total}`;
+ final.value = `  نام نام خانوادگی:\n${fname} ${flastname}\n-مبلغ نهایی: ${total}`;
 });
