@@ -14,7 +14,7 @@ body {
  width: 100%;
  min-height: 100vh;
  /* چون پوشه img بیرون از src است، با دو نقطه (..) یک پله برمی‌گردیم عقب */
- background-image: url("/img/laptop.jpg");
+ background-image: url("./img/laptop.jpg");
  background-size: cover;
  background-repeat: no-repeat;
  background-position: center;
