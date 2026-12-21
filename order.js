@@ -26,5 +26,6 @@ btn.addEventListener("click", function () {
  } else {
   total = total - 0;
  }
- final.value = `  نام نام خانوادگی:\n${fname} ${flastname}\n-مبلغ نهایی: ${total}`;
+ final.value = `نام ونام خانوادگی:\n${fname} 
+ ${flastname}\n-مبلغ نهایی: ${total}`;
 });

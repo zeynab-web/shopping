@@ -6,13 +6,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Document</title>
  </head>
-
-
-<body id="app" class="m-0 mx-auto min-h-screen overflow-x-hidden">
+ <body id="app" class="m-0 mx-auto min-h-screen overflow-x-hidden">
   <!-- ###################3 -->
   <div
-   class="items-center mx-auto justify-center shadow- shadow-white flex
-    min-h-screen bg-[url('./img/laptop.jpg')] bg-contain w-full h-full overflow-x-hidden"
+   class="items-center mx-auto justify-center shadow- shadow-white flex min-h-screen bg-[url('./img/laptop.jpg')] bg-contain w-full h-full overflow-x-hidden"
   >
    <div
     class="border-white/30 overflow-auto items-center bg-white/10 backdrop-blur-md justify-center max-w-md p-6 md:p-10 w-full rounded-2xl shadow-lg shadow-blue-400 text-center"
@@ -22,7 +19,7 @@
     >
      آموزشگاه برنامه نویسی
     </h1>
-    
+
     <!-- نام -->
     <div class="shadow-blue-200 shadow-2xl mt-3">
      <label
@@ -37,10 +34,11 @@
       class="w-full bg-gray-200 h-12 px-4 border border-gray-300 rounded-lg text-base focus:ring-2 focus:ring-blue-500"
      />
     </div>
-
     <!-- نام خانوادگی -->
     <div class="mt-3 shadow-blue-200 shadow-2xl">
-     <label for="family" class="block mt-2 text-sm font-medium text-gray-950 mb-1"
+     <label
+      for="family"
+      class="block mt-2 text-sm font-medium text-gray-950 mb-1"
       >نام خانوادگی:</label
      >
      <input
@@ -53,7 +51,9 @@
 
     <!-- drupdownlist 1 -->
     <div class="shadow-2xl shadow-blue-200 mt-3">
-     <label for="bookdrap" class="block text-sm font-medium text-gray-950 mb-1">انتخاب کنید</label>
+     <label for="bookdrap" class="block text-sm font-medium text-gray-950 mb-1"
+      >انتخاب کنید</label
+     >
      <select
       id="bookdrap"
       class="w-full bg-gray-200 h-12 px-2 py-2 shadow-2xl shadow-blue-200 rounded-b-xl text-base focus:ring-2 focus:ring-blue-500 cursor-pointer border-gray-300"
@@ -66,7 +66,9 @@
 
     <!-- انتخاب دوم -->
     <div class="shadow-2xl shadow-blue-200 mt-3">
-     <label for="dropname" class="block text-sm font-medium text-gray-950 mb-1">انتخاب کنید</label>
+     <label for="dropname" class="block text-sm font-medium text-gray-950 mb-1"
+      >انتخاب کنید</label
+     >
      <select
       id="dropname"
       class="text-gray-700 w-full bg-gray-200 h-12 px-2 py-2 shadow-2xl shadow-blue-200 rounded-b-xl text-base focus:ring-2 focus:ring-blue-500 cursor-pointer border-gray-300"
@@ -79,7 +81,9 @@
     </div>
 
     <!-- شیوه پرداخت -->
-    <div class="mt-3 w-full rounded-2xl shadow-2xl bg-blue-50 p-3 shadow-blue-200 flex items-center justify-center gap-3">
+    <div
+     class="mt-3 w-full rounded-2xl shadow-2xl bg-blue-50 p-3 shadow-blue-200 flex items-center justify-center gap-3"
+    >
      <label>کارت</label>
      <input type="radio" value="m" name="l" />
      <label>فلش پستی</label>
@@ -100,7 +104,8 @@
      <label
       id="text-shap"
       class="text-zinc-100 font-black shadow-2xl shadow-white block mt-3"
-      >تخفیف ویژه <span style="color: red">30%</span> برای یک میلیون خرید:</label
+      >تخفیف ویژه <span style="color: red">30%</span> برای یک میلیون
+      خرید:</label
      >
     </div>
 
@@ -110,7 +115,7 @@
       id="final"
       class="mt-4 rounded-2xl border-white/30 bg-white p-6 shadow-2xl backdrop-blur-md w-full"
      ></textarea>
-     
+
      <div
       class="items-center h-9 md:h-12 shadow-2xl shadow-white justify-center flex font-bold mt-2 md:mt-4 bg-white rounded-2xl text-gray-800"
      >
@@ -120,13 +125,7 @@
    </div>
   </div>
 
-  <script type="module" src="./src/main.js"></script>
+  <!-- <script type="module" src="./src/main.js"></script> -->
   <script type="module" src="./order.js"></script>
  </body>
-</html>
-
-
-
-
-
 </html>
